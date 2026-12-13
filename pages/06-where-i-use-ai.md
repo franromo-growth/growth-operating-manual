@@ -117,5 +117,6 @@ three questions above.
 holds three read-only agents built on these rules: a script does the
 arithmetic, the model does the reading, and nothing can change the account.
 Ten requests, each run three times against answers planted in synthetic
-data: 27 of the 30 runs passed every check, and the three that failed are
-published with the rest, as are four new cases judged by another model.
+data: 28 of the 30 runs passed every check, and the two that failed are
+published with the rest, as are new cases judged by another model and what
+was changed because of them.

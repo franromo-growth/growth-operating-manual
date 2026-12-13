@@ -6,10 +6,10 @@ held to.
 ## About me
 
 In marketing since 2015 and in paid acquisition since 2020, in B2B SaaS and
-marketplaces. I have run budgets of up to €120,000 a month across 12
-markets in Europe, the Middle East and the US, on Google, Microsoft, Meta
-and LinkedIn. I use AI agents for the watching and drafting, so my time goes
-to decisions.
+marketplaces. I have run budgets of up to €120,000 a month across 12 markets
+in Europe, the Middle East and the US, on Google, Microsoft, Meta and
+LinkedIn. I use AI agents for the watching and drafting, so my time goes to
+decisions.
 
 Results by role are on [LinkedIn](https://www.linkedin.com/in/franromo), and
 more about me on [franromo.com](https://franromo.com).
@@ -51,8 +51,8 @@ were planted deliberately and documented, so every result can be checked
 against the truth. The figures on these pages come from that data.
 
 - [crm-to-bidding](https://github.com/franromo-growth/crm-to-bidding): what
-  each lead is worth, sent back to the ad platforms, and the CRM checked
-  against what they report.
+  each lead is worth, sent back to the ad platforms, and the CRM (or the
+  warehouse behind it) checked against what they report.
 - [growth-budget-planner](https://github.com/franromo-growth/growth-budget-planner):
   where the next euro should go, and whether it pays back at all.
 - [paid-media-skills](https://github.com/franromo-growth/paid-media-skills):

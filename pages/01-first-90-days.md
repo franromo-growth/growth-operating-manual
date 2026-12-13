@@ -20,8 +20,9 @@ longer.
 
 - **Where leadership's numbers come from.** Before I open an ad account I
   find the report leadership trusts and how it is built. Then I set it
-  against the CRM and the platforms until there is one source of truth: the
-  same lead, the same sale and the same euro, counted once.
+  against the CRM, the data warehouse if there is one, and the platforms
+  until there is one source of truth: the same lead, the same sale and the
+  same euro, counted once.
 - **What sales sees.** Sales knows which leads are worth calling and which
   never answer. Talking to them surfaces problems no dashboard shows.
 - **The funnel, in person.** I fill in the forms, book the demo and follow

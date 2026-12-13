@@ -11,7 +11,8 @@ because no decision depends on the result, it does not run.
 
 1. **The question.**
 2. **The decision it will change,** and what we do in each case.
-3. **The metric,** in the CRM, at the earliest stage that predicts pipeline.
+3. **The metric,** in the shared count (the CRM or the warehouse), at the
+   earliest stage that predicts pipeline.
 4. **The smallest effect it can detect** with the volume it will get.
 5. **How long it runs,** in whole weeks: the time the metric takes to
    mature, plus the weeks the smallest effect needs.
@@ -50,11 +51,11 @@ audiences. For questions they cannot split cleanly, such as brand search or
 a whole channel, I switch it off in some regions and compare them with the
 rest.
 
-Whatever the tool, the result is read in the CRM. A platform reporting on
-its own test uses its own attribution, which is part of what is being
-tested. When the CRM has too few events for the effect, as in a brand
-holdout in one market, the card names the closest measure with volume and
-what it cannot show.
+Whatever the tool, the result is read in the shared count, not in the
+platform. A platform reporting on its own test uses its own attribution,
+which is part of what is being tested. When it has too few events for the
+effect, as in a brand holdout in one market, the card names the closest
+measure with volume and what it cannot show.
 
 ## Reading the result
 

@@ -92,12 +92,16 @@ model, and I keep them apart from what the CRM records. When a market's
 consent rate changes, after a new banner or a new law, its platform numbers
 move without anything having happened to the business.
 
-## The CRM is the shared count
+## One shared count
 
 Each platform counts conversions its own way, with its own attribution
 window and its own idea of who saw what. Their figures are good for
 comparing campaigns inside that platform. Comparing platforms and markets
-for budget starts from what the CRM records.
+for budget starts from one shared count of leads, stages and revenue. It
+lives in the CRM, or in the data warehouse (BigQuery, Redshift) where the
+CRM is joined with product and billing data, which is the better place when
+there is one. On these pages, "the CRM" means whichever of the two holds
+that count.
 
 Adding the platforms together gives more sales than the business has,
 because each one claims the same customer. First-party data fails as well: a

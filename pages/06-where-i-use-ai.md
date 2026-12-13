@@ -1,16 +1,16 @@
 # Where I use AI
 
-Every page before this one has an agent somewhere in it. This page is the
+Most pages before this one have an agent in them. This page sets out the
 rules behind them: where AI works, where it does not, and how a person stays
 in charge without becoming the bottleneck.
 
 ## The principle
 
-> AI reads, watches and drafts faster than any team, and it hands the
-> arithmetic to scripts that are tested. What it cannot do is decide what
-> matters for this business, notice when an answer is plausible and wrong,
-> or own the consequence. That stays with people, and the rest of this
-> page is how I keep it there.
+> AI reads, watches and drafts far faster than a team can, and it hands
+> the arithmetic to scripts that are tested. What it cannot do is decide
+> what matters for this business, notice when an answer is plausible but
+> wrong, or own the consequence. That stays with people, and the rest of
+> this page is how I keep it there.
 
 ## Where it works
 
@@ -33,14 +33,14 @@ in charge without becoming the bottleneck.
 - **What matters.** Budget, targets, which conversion the platforms bid on,
   what to test next. These depend on things no dataset holds: the cash, the
   sales team, the next round, what leadership is trying to do.
-- **What is said to customers.** A claim goes into an ad once someone has
-  checked it is true, whoever drafted it.
+- **What is said to customers.** A claim goes into an ad only once someone
+  has checked it is true, whoever drafted it.
 - **Personal data.** Customer data goes only to approved tools, and only the
   fields the task needs.
 
 ## A person in the loop, where it is needed
 
-Not every action needs a person. A loop on everything makes the team the
+Not every action needs a person. A person approving everything becomes the
 bottleneck, and approvals done in bulk stop being reviews. So the level of
 control depends on three questions: can it be undone, what does a mistake
 cost, and has this agent already proved itself on this exact task.
@@ -69,11 +69,11 @@ by a model, which is not perfectly consistent, so one pass or one failure
 means little. What counts is the pattern over repeated runs. The tests run
 again whenever the model underneath changes.
 
-I also know how these systems fail, and the tests are built around it. Left
-alone with a spreadsheet a model miscounts. Asked about a week, it finds a
-story even when nothing happened. Asked a leading question, it agrees with
-whoever is asking. Until an agent has been tested against those failures, it
-does nothing on its own.
+These systems fail in predictable ways, and the tests are built around them.
+Left alone with a spreadsheet a model miscounts. Asked about a week, it
+finds a story even when nothing happened. Asked a leading question, it
+agrees with whoever is asking. Until an agent has been tested against those
+failures, it does nothing on its own.
 
 ## Access
 

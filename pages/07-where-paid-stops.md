@@ -22,16 +22,16 @@ leave.
 The device matters as much as the channel. A product built for a desktop
 screen is hard to try on a phone, and most traffic from Meta arrives on a
 phone. A trial started there rarely reaches the steps that predict a sale.
-So the sign-up flow on mobile asks for little and hands the person over to a
+So the sign-up flow on mobile asks for little and moves the person on to a
 computer: an email with a link to continue there, or a demo booked for
 later. I read activation by the device the trial started on, because a
 channel that looks weak is often a channel that arrives on the wrong screen.
 A platform is only asked to optimise for activation when enough of its users
 can reach it.
 
-Trials that stall are a product question as much as a marketing one. I take
+Trials that stall are a product question as much as a marketing one. I bring
 product the numbers: where each channel's users drop off, and how many sales
-each drop-off costs. The first session is then worked on together.
+each drop-off costs. Then we work on the first session together.
 
 ## Sales capacity sets the ceiling
 
@@ -80,4 +80,4 @@ test is the one paid faces: qualified leads and pipeline.
 ## See it running
 
 This page has no repo behind it. The three repos cover paid acquisition
-only.
+only, and the budget planner assumes sales has room for every extra lead.

@@ -20,10 +20,10 @@ value of a stage, or a test to start or stop.
 ## Every day: measurement, by exception
 
 Agents check daily that the CRM and the platforms still agree: conversions
-uploaded, click identifiers (gclid, fbclid) arriving, no stage stuck at
-zero, consent rates steady by country. Nobody reads a reconciliation report
-each morning. When something breaks, the alert says which market, which
-platform and how many euros, and goes to whoever owns it.
+uploaded, click identifiers arriving, no stage stuck at zero, consent rates
+steady by country. Nobody reads a reconciliation report each morning. When
+something breaks, the alert says which market, which platform and how many
+euros, and goes to whoever owns it.
 
 ## Who decides what
 
@@ -76,9 +76,9 @@ who do.
 ## Friday: the note to leadership
 
 The same structure every week: the conclusion in two lines, a table of the
-last three weeks, and a short reading of the context, meaning changes made,
-seasonality and incidents. An agent drafts it from the same data as Monday's
-number, and I correct it and sign it.
+last three weeks, and brief context on changes made, seasonality and
+incidents. An agent drafts it from the same data as Monday's number, and I
+correct it and sign it.
 
 ## What breaks a week
 
@@ -98,8 +98,9 @@ mistake is small and can be undone.
 
 [paid-media-skills](https://github.com/franromo-growth/paid-media-skills)
 holds three of these agents, all read-only: the weekly note, the search term
-review and the Meta creative review. There the weekly note covers spend,
-clicks and leads against the monthly target; pipeline needs the CRM joined
-as on [page 2](02-conversions-and-value.md). Each agent is scored against
-answers planted in synthetic data, and the weekly note can say that nothing
+review and the Meta creative review. There the weekly note, a first draft of
+Monday's, covers spend, clicks and leads against the monthly target;
+pipeline needs the CRM data joined in, as described on [page
+2](02-conversions-and-value.md). Each agent is scored against answers
+planted in synthetic data, and the weekly note can say that nothing
 happened.

@@ -6,19 +6,30 @@ held to.
 ## About me
 
 In marketing since 2015 and in paid acquisition since 2020, in B2B SaaS and
-marketplaces. I have run budgets of up to €120,000 a month across twelve
+marketplaces. I have run budgets of up to €120,000 a month across 12
 markets in Europe, the Middle East and the US, on Google, Microsoft, Meta
-and LinkedIn. I build the AI agents and systems my week runs on.
+and LinkedIn. I use AI agents for the watching and drafting, so my time goes
+to decisions.
 
-Results by role are on [LinkedIn](https://www.linkedin.com/in/franromo),
-and more about me on [franromo.com](https://franromo.com).
+Results by role are on [LinkedIn](https://www.linkedin.com/in/franromo), and
+more about me on [franromo.com](https://franromo.com).
 
 ## What this is
 
 The way I work as Head of Growth and Performance in a B2B company that
 splits one budget across several markets and channels. Each page gives a
-rule someone could disagree with, the mistake it is there to prevent, and, for
-six of them, a repo where the rule can be seen working.
+rule someone could disagree with, the mistake it is there to prevent, and,
+for six of them, where the rule can be seen working in one of three repos.
+
+## In a marketplace
+
+The same rules hold in a marketplace, with three changes. There are two
+sides to acquire, and the scarcer one sets the budget: spend on demand the
+supply cannot serve is wasted, and the reverse. The value sent to the
+platforms is what a match earns the business, net revenue rather than the
+value transacted (GMV). And the ceiling that sales capacity sets on [page
+7](pages/07-where-paid-stops.md) becomes liquidity: how many requests find a
+match in time.
 
 ## In one minute
 
@@ -36,20 +47,20 @@ six of them, a repo where the rule can be seen working.
 
 Three repos apply these rules to the data of Tallybrook, a fictional B2B
 software company selling in six European markets. The problems in its data
-were planted on purpose and are declared, so every result can be checked
+were planted deliberately and documented, so every result can be checked
 against the truth. The figures on these pages come from that data.
 
-- [crm-to-bidding](https://github.com/franromo-growth/crm-to-bidding):
-  what each lead is worth, sent back to the ad platforms, and the CRM
-  checked against what they report.
+- [crm-to-bidding](https://github.com/franromo-growth/crm-to-bidding): what
+  each lead is worth, sent back to the ad platforms, and the CRM checked
+  against what they report.
 - [growth-budget-planner](https://github.com/franromo-growth/growth-budget-planner):
   where the next euro should go, and whether it pays back at all.
 - [paid-media-skills](https://github.com/franromo-growth/paid-media-skills):
   three read-only agents for the weekly work, scored against known answers.
 
-Drafted with Claude from my notes. Every rule here is one I apply.
+Drafted with Claude from my notes.
 
 ## Licence
 
-[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Quote or adapt
-it freely, with credit.
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Quote or adapt it
+freely, with credit.

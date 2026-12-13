@@ -5,10 +5,11 @@ and where should less. The usual answer is to move it towards the campaigns
 with the best return.
 
 I ask a different question: would an extra euro pay back, and where would it
-return the most? Inside one channel, when its campaigns saturate in the same way, the average return and the next euro rank them alike. Between channels, and against the
-payback limit, they often do not. In the usual jargon, budget follows
-marginal ROAS, and average ROAS only describes the past. When an extra euro
-would not pay back anywhere, I spend less.
+return the most? Within a channel whose campaigns saturate in the same way,
+the average return and the next euro rank them alike. Between channels, and
+against the payback limit, they often do not. In the usual jargon, budget
+follows marginal ROAS, and average ROAS only describes the past. When an
+extra euro would not pay back anywhere, I spend less.
 
 ## Why the average misleads
 
@@ -31,11 +32,17 @@ is the full one: media, plus the sales and marketing time and tools behind
 each new customer. In B2B the salespeople often cost more than the ads, and
 a payback on media alone looks shorter than it is. A payback longer than a
 year also counts on the customer renewing, so it rests on retention as much
-as on acquisition. I agree it with finance or leadership in the first month,
-from the cash the company has and what it is trying to do. After a funding
-round it can stretch. On the way to profitability it shortens. It changes
-when the company's situation changes, and never because a campaign needs it
-to.
+as on acquisition. I agree the limit with finance or leadership in the first
+month, from the cash the company has and what it is trying to do. After a
+funding round it can stretch. On the way to profitability it shortens. It
+changes when the company's situation changes, and never because a campaign
+needs it to.
+
+The limit is measured on that full cost. The next euro, though, is judged on
+media plus what grows with each new customer, such as commissions and
+onboarding: a sales team with room does not cost more because paid brings
+one more lead. When the team is at capacity, the next euro also has to pay
+for the next hire ([page 7](07-where-paid-stops.md)).
 
 Every euro then faces the same test: does it pay back inside that limit?
 Beating another campaign is not enough. A whole budget can fail the test at
@@ -53,8 +60,8 @@ The best returns in any account belong to brand search and retargeting. They
 are also the campaigns most likely to collect demand that would have arrived
 anyway, so part of their return is borrowed from other channels.
 
-Before they get more budget, they show their lift. In order of how much I
-trust the answer:
+Before they get more budget, they have to prove their lift. In order of how
+much I trust the answer:
 
 - **Switch it off somewhere and compare.** Brand search off in one market or
   region for several weeks, the rest unchanged. I pick a market that looks
@@ -73,10 +80,11 @@ The split between whole channels is a bigger question than any single test
 can answer. A marketing mix model (MMM) estimates what each channel
 contributes from the history of spend and sales. The usual advice is to wait
 for two or three years of weekly data, but Bayesian models such as Google's
-Meridian (they start from what is already known and update it with each new
-week) take regional data and the results of earlier tests as a starting
-point, so a first version is useful much sooner. The holdouts above are what
-keep that model honest.
+Meridian start from what is already known, including regional data and
+earlier test results, and update it each week, so a first version is useful
+much sooner. It still needs spend that moves across channels and enough
+sales to learn from; below that, the holdouts carry the decision on their
+own. The holdouts above are what keep that model honest.
 
 ## Moving the money
 
@@ -86,18 +94,21 @@ Every week I check that each campaign spends what was planned and that
 nothing has broken, such as a budget running out at noon. Nothing is judged
 at that point.
 
-After one sales cycle I judge. In B2B a lead becomes pipeline weeks after
-the click, so a budget change is read four to six weeks later against what
-it was expected to do, and undone if it did not deliver.
+I judge results only after a full sales cycle. In B2B a lead becomes
+pipeline weeks after the click, so a budget change is read once the leads it
+bought have had time to get there, against what it was expected to do, and
+undone if it did not deliver. In a small account one step may never show in
+the counts. Then it is judged on whether the money went where the plan said,
+and the question it raised goes to a test.
 
-Step size depends on the platform, and platforms change their rules, so
-these were checked in their help pages in December 2026. Since October 2026
-Google no longer shows a learning period after a budget or target change. A
-large jump in a target still moves delivery for days, and bigger steps buy
-weaker auctions and blur what caused the result, so the steps stay moderate
-there too. Meta says a large budget change can restart learning and
-publishes no safe percentage, so there I move in small steps, one change at
-a time.
+Safe step sizes differ by platform and change over time; the guidance below
+was checked against each platform's help pages in December 2026. Since
+October 2026 Google no longer shows a learning period after a budget or
+target change. A large jump in a target still moves delivery for days, and
+bigger steps push spend into weaker auctions and blur what caused the
+result, so the steps stay moderate there too. Meta says a large budget
+change can restart learning and publishes no safe percentage, so there I
+move in small steps, one change at a time.
 
 ## What goes wrong at most budget reviews
 
@@ -120,16 +131,16 @@ payback limit, on the same synthetic company. Its curves give every campaign
 of a channel the same shape, so inside a channel it ranks them as their
 average return does; the difference shows between channels and in the total.
 There, brand search shows €4.54 per euro, yet with brand switched off for
-eight weeks 88% of its clicks arrived anyway. That is read in clicks; in
-leads, eight weeks of one market are too few to say. Following the best
-average return promises +3.81% and delivers +0.12%. An extra euro across the
-budget, brand search and retargeting aside, takes 21 months to pay back
-against a limit of 18, counting media alone and contracts that renew. With
-sales and marketing costing as much again, it would take 41. It also shows
-where growth would come from. Two Spanish campaigns, one in search and one
-on Meta, earn a rise and cannot take one: the first loses its impressions to
-ad rank, the second has reached most of its audience, so the lever there is
-the bid, the ad and the audience. And it proposes raising generic search in
-Germany and France by 30% as a test: it is the only channel whose next euro
-pays back on the central estimate, and its range is too wide to settle
-without one.
+eight weeks 88% of its clicks arrived anyway. That is measured in clicks;
+eight weeks in one market are too few to measure it in leads. Following the
+best average return promises +3.81% and delivers +0.12%. An extra euro
+across the budget, brand search and retargeting aside, takes 21 months to
+pay back against a limit of 18, counting media alone and contracts that
+renew. With sales and marketing costing as much again, it would take 41. It
+also shows where growth would come from. Two Spanish campaigns, one in
+search and one on Meta, deserve more budget and cannot absorb it: the first
+loses its impressions to ad rank, the second has reached most of its
+audience, so the lever there is the bid, the ad and the audience. And it
+proposes raising generic search in Germany and France by 30% as a test: it
+is the only channel whose next euro pays back on the central estimate, and
+its range is too wide to settle without one.

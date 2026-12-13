@@ -6,9 +6,9 @@ platform does exactly what I asked and brings more of the cheapest leads.
 
 My rule is to bid on the deepest stage that still gives the platform enough
 volume, with room to spare, and to give every lead a value the day it
-arrives, even though that value is an estimate. A rough value in the right
-order, sent today, teaches the algorithm more than an exact one two months
-late.
+arrives, even though that value is an estimate. A rough value that ranks
+leads in the right order, sent today, teaches the algorithm more than an
+exact one two months late.
 
 ## First, the stages in writing
 
@@ -22,7 +22,7 @@ the sales team changes, and the bidding learns from it.
 
 The deeper the stage, the closer it is to revenue and the fewer events the
 platform has to learn from. Google asks for about 15 conversions in 30 days
-on a conversion action before target ROAS can be set, and maximising
+on a conversion action before Target ROAS can be set, and maximising
 conversion value has no minimum at all. That floor is where a strategy may
 start, not where it is stable. A strategy learns from the conversions of the
 campaigns that share it, so I want about half as much again per strategy:
@@ -39,7 +39,8 @@ How deep depends on the campaign:
 - **Campaigns with volume** can bid on qualified leads or opportunities.
   Brand search and retargeting often have it, but they mostly collect demand
   that would arrive anyway ([page 3](03-the-next-euro.md)), so a deeper
-  signal there sharpens the collecting more than it adds customers.
+  signal there makes them better at harvesting existing demand rather than
+  adding customers.
 - **Prospecting and new campaigns** bid on the lead, with a value, until
   they have the volume to go deeper.
 
@@ -68,10 +69,10 @@ company, it learns the right thing even when both figures are a little off.
 A small market starts from the average of the others, and its own sales earn
 weight as they add up. A handful of unusual deals cannot move it far.
 
-The value belongs to the lead, whatever channel brought it. The channel in a
-CRM is the last click, so a value per channel would pay brand search for
-demand that other channels created. What I do check, channel by channel, is
-whether leads close as their values predicted. When one channel's leads
+The value belongs to the lead, whatever channel brought it. The channel a
+CRM records is the last click, so a value per channel would pay brand search
+for demand that other channels created. What I do check, channel by channel,
+is whether leads close as their values predicted. When one channel's leads
 close clearly worse, the correction goes into that channel's target and
 budget, and the value of the lead stays as it is.
 
@@ -82,9 +83,9 @@ country. Consent mode lets Google estimate the conversions it cannot
 observe. Enhanced conversions, which match on hashed email, and server-side
 tagging (measurement from the company's own server rather than the browser)
 recover part of the rest. Those two only recover conversions from people who
-accepted and that the browser lost on the way. The people who refused stay
-in consent mode's estimate, counted and never identified. All three are part
-of the setup from the start.
+consented but whose conversions the browser lost. The people who refused
+stay in consent mode's estimate, counted and never identified. All three are
+part of the setup from the start.
 
 The estimated conversions are useful for bidding. For counting they are a
 model, and I keep them apart from what the CRM records. When a market's
@@ -105,8 +106,8 @@ code that ties a sale to its ad click), a consent banner hides people. So an
 agent checks the CRM against every platform each day, and a gap that moves
 is treated as a fault until someone shows it is not. A stage that stops
 arriving shows within a day. A partial loss in a small market takes a few
-weeks of data to stand out from normal variation, so that alarm reads
-weekly.
+weeks of data to stand out from normal variation, so that alert runs on
+weekly data.
 
 The CRM has its own bias. It records the last click, so channels that start
 the conversation, LinkedIn above all, look worse in it than they are, and
@@ -132,7 +133,7 @@ market and lead profile, small markets blended towards the rest, and a check
 of every platform against the CRM. There, a German lead from a company of 50
 to 199 employees is worth €158 with a business email and €62 with a free
 one, and Meta reports 1.30 leads for every lead in the CRM. Meta's leads
-also closed at about half of what their profile predicted, so its
-cost-per-lead target, counted on the leads in the CRM, starts at half of
-those values. And no Meta ad set there can leave learning: the whole account
-brings 22 leads a week, against the 50 one ad set needs.
+also closed at about half of what their profile predicted, so whatever
+cost-per-lead target the values imply, Meta's, counted on the leads in the
+CRM, starts at half of it. And no Meta ad set there can leave learning: the
+whole account brings 22 leads a week, against the 50 one ad set needs.

@@ -13,7 +13,8 @@ because no decision depends on the result, it does not run.
 2. **The decision it will change,** and what we do in each case.
 3. **The metric,** in the CRM, at the earliest stage that predicts pipeline.
 4. **The smallest effect it can detect** with the volume it will get.
-5. **How long it runs,** at least one full sales cycle.
+5. **How long it runs,** in whole weeks: the time the metric takes to
+   mature, plus the weeks the smallest effect needs.
 6. **The result that makes me act,** and the one that makes me stop.
 
 ## What deserves a slot
@@ -51,17 +52,19 @@ rest.
 
 Whatever the tool, the result is read in the CRM. A platform reporting on
 its own test uses its own attribution, which is part of what is being
-tested.
+tested. When the CRM has too few events for the effect, as in a brand
+holdout in one market, the card names the closest measure with volume and
+what it cannot show.
 
 ## Reading the result
 
 The result is compared with the threshold on the card and read as a range. A
-12% lift with a range from -5% to +29% might be anything from a loss to a
+12% lift with a range from −5% to +29% might be anything from a loss to a
 big win.
 
-Before believing it, I check that nothing else got in: another change in the
-same weeks, seasonality, a tracking fault, a few large deals carrying the
-whole difference. Segments are only read if the card listed them. Cut a
+Before believing it, I check that nothing else interfered: another change in
+the same weeks, seasonality, a tracking fault, a few large deals carrying
+the whole difference. Segments are only read if the card listed them. Cut a
 result enough ways and some segment will always look like a winner.
 
 ## Three endings
@@ -73,8 +76,8 @@ always hold on all of it.
 **It loses.** It is undone and written down.
 
 **It is inconclusive.** That is a result too: any difference is smaller than
-this business can see. The choice then goes to cost and simplicity, and the
-test is not extended week after week in the hope that it turns.
+this business can detect. The choice then goes to cost and simplicity, and
+the test is not extended week after week in the hope that it turns.
 
 ## The record
 
@@ -83,7 +86,7 @@ decision added. A year on, that record stops the team testing the same idea
 twice and shows leadership what testing has paid for.
 
 An agent prepares each readout: the numbers, the range, the checks for
-anything that got in. A person reads it and makes the call.
+anything that interfered. A person reads it and makes the call.
 
 ## How tests get wasted
 
@@ -94,17 +97,16 @@ duration on the card is kept.
 rate or a cheaper lead can still bring worse pipeline. The metric on the
 card decides.
 
-**Lots of small tests that nobody can read.** Ten tests too small to find
+**Many small tests that nobody can interpret.** Ten tests too small to find
 anything teach less than one built around a question that matters.
 
 ## See it running
 
 [growth-budget-planner](https://github.com/franromo-growth/growth-budget-planner)
-ends its report with three tests rather than a bigger budget move, because
-on its synthetic data one budget step cannot be read in leads: a second
-brand holdout, a first retargeting holdout and one larger move in generic
-search.
+proposes three tests rather than a bigger budget move, because on its
+synthetic data one budget step cannot be read in leads: a second brand
+holdout, a first retargeting holdout and one larger move in generic search.
 [paid-media-skills](https://github.com/franromo-growth/paid-media-skills)
 compares each Meta ad with the rest of its campaign on cost per qualified
-lead, together with the chance that the gap is luck, and only calls an ad
-weak when both point the same way.
+lead, and on qualified share with how often luck alone would give a gap that
+large, and only calls an ad weak when both point the same way.

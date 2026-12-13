@@ -16,23 +16,22 @@ longer.
 > even where I would do it differently. A change I cannot measure yet is a
 > change I cannot defend.
 
-## Week 1. Find the number leadership trusts
+## Week 1: find the number leadership trusts
 
 - **Where leadership's numbers come from.** Before I open an ad account I
   find the report leadership trusts and how it is built. Then I set it
   against the CRM and the platforms until there is one source of truth: the
   same lead, the same sale and the same euro, counted once.
 - **What sales sees.** Sales knows which leads are worth calling and which
-  never answer. That finds problems no dashboard shows.
+  never answer. Talking to them surfaces problems no dashboard shows.
 - **The funnel, in person.** I fill in the forms, book the demo and follow
   my own lead to the sales team. A slow reply or a broken calendar link
   shows up there before it shows in any report.
-- **What a customer is worth.** Lifetime value, what we can afford to pay to
-  win a customer (CAC), and how many months of margin it takes to earn that
-  back (CAC payback). Without those three, every priority is a guess about
-  size.
+- **What a customer is worth.** Lifetime value, what it costs to win a
+  customer (CAC), and how many months of margin it takes to earn that back
+  (CAC payback). Without those three, sizing any priority is guesswork.
 
-## Days 1 to 30. Understand, and fix only what leaks
+## Days 1 to 30: understand, and fix only what leaks
 
 The people who run the work every day usually do it that way for a reason: a
 gap in the wider strategy, a constraint nobody wrote down, or history. Some
@@ -45,26 +44,26 @@ week they stay open costs money and data. Spend that is plainly wasted goes
 too: a campaign sending traffic to a broken page, a placement that has not
 produced a lead in months. Switching those off resets nothing worth keeping.
 
-Slow follow-up from sales also costs money, but it is not a quick fix. It is
-a conversation with the sales lead that starts in week one and is solved
-with them.
+Slow follow-up from sales also costs money, but it is not a quick fix. It
+starts as a conversation with the head of sales in week one, and the fix is
+agreed with them.
 
 **What waits.** Anything that starts a new learning phase in the bidding
-systems: the conversion a campaign bids on, a new account structure, a large
-budget shift on a platform that restarts learning on one. This month the
-business keeps running as it was.
+systems: the conversion a campaign bids on, a new account structure, a
+budget change large enough to restart learning. This month the business
+keeps running as it was.
 
 **Fixing the data without touching the bidding.** I build better measurement
 alongside the old one. The new conversion runs as secondary, observed and
 not bid on, until it is validated. Only then does it become the goal the
 algorithms optimise for.
 
-## Day 30. What I deliver, and what I don't promise
+## Day 30: what I deliver, and what I don't promise
 
 - A report built on the validated source of truth: one view of acquisition,
   and the levers to improve it, ranked by expected impact.
-- With leadership, the direction for a shared goal between marketing and
-  sales, measured in qualified pipeline or revenue. Getting sales to sign up
+- An agreed direction, set with leadership, for a goal marketing and sales
+  share, measured in qualified pipeline or revenue. Getting sales to sign up
   to the definitions and the number usually takes the rest of the quarter,
   and I plan for that.
 - A dashboard everyone can see, built on that goal, where each team finds
@@ -74,7 +73,7 @@ What I don't promise: a target for acquisition cost or volume before the
 source of truth is validated, because until then nobody knows what the
 current number really is.
 
-## Days 31 to 90. Work across teams
+## Days 31 to 90: work across teams
 
 By now the first changes have had time to show results, so the plan can go
 further: joint work with sales, links with SEO and lifecycle, experiments
@@ -106,8 +105,8 @@ the new Head's last company turns out to have been a hypothesis.
 
 [crm-to-bidding](https://github.com/franromo-growth/crm-to-bidding) checks
 the CRM against the platforms. In its synthetic data, where the faults are
-planted and declared, it catches a form that silently loses 30% of the
-Italian click identifiers. Italy sends about fifteen leads a week, so it
-takes two weeks of data to tell that loss from noise.
+planted deliberately and documented, it catches a form that silently loses
+30% of the Italian click identifiers. Italy sends about 15 leads a week, so
+it takes two weeks of data to tell that loss from noise.
 [growth-budget-planner](https://github.com/franromo-growth/growth-budget-planner)
 answers whether the next euro pays back, and in the same data it does not.

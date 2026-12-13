@@ -90,17 +90,18 @@ exists so that the rest of the week does not end up there too.
 and a team that changes something every Monday never learns what worked.
 
 **Agents act beyond what they have earned.** One that moves money without
-approval turns a bad reading into a bad week. Before an agent joins the week
-it is scored against answers I already know, and it only acts alone where a
-mistake is small and can be undone.
+approval can spend a week's budget on one wrong reading. Before an agent
+joins the week it is scored against answers I already know, and it only acts
+alone where a mistake is small and can be undone.
 
 ## See it running
 
 [paid-media-skills](https://github.com/franromo-growth/paid-media-skills)
-holds three of these agents, all read-only: the weekly note, the search term
-review and the Meta creative review. There the weekly note, a first draft of
-Monday's, covers spend, clicks and leads against the monthly target;
-pipeline needs the CRM data joined in, as described on [page
-2](02-conversions-and-value.md). Each agent is scored against answers
+holds three of these agents, all read-only and built as Claude Code skills
+that run when someone asks rather than on a schedule: the weekly note, the
+search term review and the Meta creative review. There the weekly note, a
+first draft of Monday's, covers spend, clicks and leads against the monthly
+target; pipeline needs the CRM's later stages joined in, as described on
+[page 2](02-conversions-and-value.md). Each agent is scored against answers
 planted in synthetic data, and the weekly note can say that nothing
 happened.

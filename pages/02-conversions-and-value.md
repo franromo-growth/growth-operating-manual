@@ -25,8 +25,8 @@ platform has to learn from. Google asks for about 15 conversions in 30 days
 on a conversion action before Target ROAS can be set, and maximising
 conversion value has no minimum at all. That floor is where a strategy may
 start, not where it is stable. A strategy learns from the conversions of the
-campaigns that share it, so I want about half as much again per strategy:
-one month 30% below normal should still clear the floor.
+campaigns that share it, so I want about 1.5 times that per strategy: one
+month 30% below normal should still clear the floor.
 
 Meta sets its bar per ad set: about 50 results in the week after the last
 significant edit, or the ad set stays in learning. Few B2B accounts reach
@@ -137,7 +137,7 @@ market and lead profile, small markets blended towards the rest, and a check
 of every platform against the CRM. There, a German lead from a company of 50
 to 199 employees is worth €158 with a business email and €62 with a free
 one, and Meta reports 1.30 leads for every lead in the CRM. Meta's leads
-also closed at about half of what their profile predicted, so whatever
-cost-per-lead target the values imply, Meta's, counted on the leads in the
-CRM, starts at half of it. And no Meta ad set there can leave learning: the
-whole account brings 22 leads a week, against the 50 one ad set needs.
+also closed at about half of what their profile predicted, so Meta's
+cost-per-lead target, measured on the leads in the CRM, starts at about half
+of what the values alone imply. And no Meta ad set there can leave learning:
+the whole account brings 22 leads a week, against the 50 one ad set needs.

@@ -13,8 +13,8 @@ longer.
 
 > In the first 30 days I fix what leaks and can be undone, and I leave
 > alone anything that resets the algorithms or the team's way of working,
-> even where I would do it differently. A change I cannot measure yet is a
-> change I cannot defend.
+> even where I would do it differently. I cannot defend a change before I
+> can measure it.
 
 ## Week 1: find the number leadership trusts
 
@@ -50,9 +50,9 @@ starts as a conversation with the head of sales in week one, and the fix is
 agreed with them.
 
 **What waits.** Anything that starts a new learning phase in the bidding
-systems: the conversion a campaign bids on, a new account structure, a
-budget change large enough to restart learning. This month the business
-keeps running as it was.
+systems: the conversion a campaign bids on, a new account structure, or on
+Meta a budget change large enough to restart learning. This month the
+business keeps running as it was.
 
 **Fixing the data without touching the bidding.** I build better measurement
 alongside the old one. The new conversion runs as secondary, observed and

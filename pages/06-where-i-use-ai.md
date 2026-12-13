@@ -53,7 +53,7 @@ cost, and has this agent already proved itself on this exact task.
   where the agent has a scored record.
 - **Proposes, a person approves.** Anything that moves money, changes what a
   campaign bids on, or reaches a customer. The proposal carries its reason,
-  so whoever approves it can actually judge it.
+  so whoever approves it can judge it.
 - **Never.** Strategy, targets and anything that cannot be undone.
 
 An agent moves up a level when its scores justify it. A few good weeks are
@@ -62,8 +62,8 @@ not enough.
 ## How I know it is right
 
 Every agent is tested before it joins the week. The test data has the
-answers planted in it, and a run that opens the files holding those answers
-fails. When a review shows a planted answer was wrong, it is fixed and the
+answers planted in it, and an agent that opens the answer files fails the
+test. When a review shows a planted answer was wrong, it is fixed and the
 tests run again, and the change is written down. Part of the grading is done
 by a model, which is not perfectly consistent, so one pass or one failure
 means little. What counts is the pattern over repeated runs. The tests run
@@ -117,5 +117,5 @@ three questions above.
 holds three read-only agents built on these rules: a script does the
 arithmetic, the model does the reading, and nothing can change the account.
 Ten requests, each run three times against answers planted in synthetic
-data: 28 of the 30 runs passed every check, and the two that failed are
-published with the rest.
+data: 27 of the 30 runs passed every check, and the three that failed are
+published with the rest, as are four new cases judged by another model.

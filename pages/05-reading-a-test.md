@@ -35,7 +35,7 @@ a way to measure it.
 ## Can it be read?
 
 That is settled before launch. B2B has few sales, so the metric is usually a
-qualified lead or an opportunity, whichever genuinely predicts pipeline.
+qualified lead or an opportunity, whichever predicts pipeline.
 
 The smallest detectable effect is calculated from the expected volume. If it
 is larger than any change I could realistically expect, the test cannot
@@ -53,9 +53,9 @@ rest.
 
 Whatever the tool, the result is read in the shared count, not in the
 platform. A platform reporting on its own test uses its own attribution,
-which is part of what is being tested. When it has too few events for the
-effect, as in a brand holdout in one market, the card names the closest
-measure with volume and what it cannot show.
+which is part of what is being tested. When the shared count has too few
+events for the effect, as in a brand holdout in one market, the card names
+the closest measure with volume and what it cannot show.
 
 ## Reading the result
 
@@ -98,8 +98,9 @@ duration on the card is kept.
 rate or a cheaper lead can still bring worse pipeline. The metric on the
 card decides.
 
-**Many small tests that nobody can interpret.** Ten tests too small to find
-anything teach less than one built around a question that matters.
+**Many small tests that nobody can interpret.** I would rather run one test
+large enough to read, on a question that matters, than ten too small to find
+anything.
 
 ## See it running
 

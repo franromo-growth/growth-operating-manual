@@ -38,11 +38,12 @@ funding round it can stretch. On the way to profitability it shortens. It
 changes when the company's situation changes, and never because a campaign
 needs it to.
 
-The limit is measured on that full cost. The next euro, though, is judged on
-media plus what grows with each new customer, such as commissions and
-onboarding: a sales team with room does not cost more because paid brings
-one more lead. When the team is at capacity, the next euro also has to pay
-for the next hire ([page 7](07-where-paid-stops.md)).
+That gives two costs, for two uses. The payback the company reports, and the
+limit, are on the full cost. A decision about one more euro counts only what
+that euro adds: media, plus what grows with each new customer, such as
+commissions and onboarding. A sales team with spare hours costs the same
+with one more lead. When the team is at capacity, the next euro also has to
+pay for the next hire ([page 7](07-where-paid-stops.md)).
 
 Every euro then faces the same test: does it pay back inside that limit?
 Beating another campaign is not enough. A whole budget can fail the test at
@@ -56,9 +57,9 @@ turning up later in the numbers as a surprise.
 
 ## Brand and retargeting prove what they add
 
-The best returns in any account belong to brand search and retargeting. They
-are also the campaigns most likely to collect demand that would have arrived
-anyway, so part of their return is borrowed from other channels.
+The best returns in most accounts belong to brand search and retargeting.
+They are also the campaigns most likely to collect demand that would have
+arrived anyway, so part of their return is borrowed from other channels.
 
 Before they get more budget, they have to prove their lift. In order of how
 much I trust the answer:
@@ -80,11 +81,11 @@ The split between whole channels is a bigger question than any single test
 can answer. A marketing mix model (MMM) estimates what each channel
 contributes from the history of spend and sales. The usual advice is to wait
 for two or three years of weekly data, but Bayesian models such as Google's
-Meridian start from what is already known, including regional data and
-earlier test results, and update it each week, so a first version is useful
-much sooner. It still needs spend that moves across channels and enough
-sales to learn from; below that, the holdouts carry the decision on their
-own. The holdouts above are what keep that model honest.
+Meridian can take earlier test results as a starting point and use regional
+data, so a first version is useful with less history. It still needs spend
+that moves across channels and enough sales to learn from; below that, the
+holdouts carry the decision on their own. The holdouts above are what keep
+that model honest.
 
 ## Moving the money
 
@@ -131,16 +132,17 @@ payback limit, on the same synthetic company. Its curves give every campaign
 of a channel the same shape, so inside a channel it ranks them as their
 average return does; the difference shows between channels and in the total.
 There, brand search shows €4.54 per euro, yet with brand switched off for
-eight weeks 88% of its clicks arrived anyway. That is measured in clicks;
-eight weeks in one market are too few to measure it in leads. Following the
-best average return promises +3.81% and delivers +0.12%. An extra euro
-across the budget, brand search and retargeting aside, takes 21 months to
-pay back against a limit of 18, counting media alone and contracts that
-renew. With sales and marketing costing as much again, it would take 41. It
-also shows where growth would come from. Two Spanish campaigns, one in
-search and one on Meta, deserve more budget and cannot absorb it: the first
-loses its impressions to ad rank, the second has reached most of its
-audience, so the lever there is the bid, the ad and the audience. And it
-proposes raising generic search in Germany and France by 30% as a test: it
-is the only channel whose next euro pays back on the central estimate, and
-its range is too wide to settle without one.
+eight weeks 88% of its clicks arrived anyway (somewhere between 60% and all
+of them). That is measured in clicks; eight weeks in one market are too few
+to measure it in leads. Following the best average return promises +3.81%
+and delivers +0.12%. An extra euro across the budget, brand search and
+retargeting aside, takes 21 months to pay back against a limit of 18,
+counting media alone and contracts that renew. With sales and marketing
+costing as much again, it would take 41. It also shows where growth would
+come from. Two Spanish campaigns, one in search and one on Meta, deserve
+more budget and cannot absorb it: the first loses its impressions to ad
+rank, the second has reached most of its audience, so the lever there is the
+bid, the ad and the audience. And it proposes raising generic search in
+Germany and France by 30% as a test: it is the only channel whose next euro
+pays back on the central estimate, and its range is too wide to settle
+without one.

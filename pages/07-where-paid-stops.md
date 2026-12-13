@@ -25,9 +25,8 @@ phone. A trial started there rarely reaches the steps that predict a sale.
 So the sign-up flow on mobile asks for little and moves the person on to a
 computer: an email with a link to continue there, or a demo booked for
 later. I read activation by the device the trial started on, because a
-channel that looks weak is often a channel that arrives on the wrong screen.
-A platform is only asked to optimise for activation when enough of its users
-can reach it.
+channel that looks weak often brings its users on mobile. A platform is only
+asked to optimise for activation when enough of its users can reach it.
 
 Trials that stall are a product question as much as a marketing one. I bring
 product the numbers: where each channel's users drop off, and how many sales
@@ -36,11 +35,10 @@ each drop-off costs. Then we work on the first session together.
 ## Sales capacity sets the ceiling
 
 Leads from paid and the sales team's own prospecting compete for the same
-hours of the people who make the first call. Past that capacity, every extra
-lead waits, and a lead that waits goes cold. So the budget plan starts from
-how many leads sales can work in a week. When paid outgrows it, the choice
-is between hiring, sending the weaker leads to automated follow-up, and
-spending less.
+hours of the people who make the first call. Past that capacity, extra leads
+wait, and leads that wait go cold. So the budget plan starts from how many
+leads sales can work in a week. When paid outgrows it, the choice is between
+hiring, sending the weaker leads to automated follow-up, and spending less.
 
 ## Leads that are not ready yet
 
@@ -54,8 +52,9 @@ against a group that did not receive it.
 SEO starts where there is already demand, and the paid accounts show where
 that is. Their search term reports list the exact phrasings that brought
 qualified leads, in every market and language, before anyone writes a page.
-A page that answers one of those questions well can rank for years, at the
-cost of a few weeks of someone's time.
+A page that answers one of those questions well keeps bringing leads long
+after the work is paid for, though in a competitive category it needs
+authority as well as a good page.
 
 More people now ask an AI assistant before they search. Those assistants
 cite pages that state facts plainly, comparisons that are fair to
@@ -69,7 +68,7 @@ names the company as a source.
 
 **Paid takes the credit.** The CRM records the last click, which is often an
 ad. Growth that came from the product, the sales team or word of mouth shows
-up as paid, the budget follows it, and what actually drove it goes unfunded.
+up as paid, the budget follows it, and what drove it goes unfunded.
 
 **More leads than sales can call.** Cost per lead looks good, and half the
 leads are called a week late or never.

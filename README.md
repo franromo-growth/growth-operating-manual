@@ -16,20 +16,10 @@ more about me on [franromo.com](https://franromo.com).
 
 ## What this is
 
-The way I work as Head of Growth and Performance in a B2B company that
-splits one budget across several markets and channels. Each page gives a
-rule someone could disagree with, the mistake it is there to prevent, and,
-for six of them, where the rule can be seen working in one of three repos.
-
-## In a marketplace
-
-The same rules hold in a marketplace, with three changes. There are two
-sides to acquire, and the scarcer one sets the budget: spend on demand the
-supply cannot serve is wasted, and the reverse. The value sent to the
-platforms is what a match earns the business, net revenue rather than the
-value transacted (GMV). And the ceiling that sales capacity sets on [page
-7](pages/07-where-paid-stops.md) becomes liquidity: how many requests find a
-match in time.
+The way I run growth and performance in a B2B company that splits one budget
+across several markets and channels. Each page gives a rule someone could
+disagree with, the mistake it is there to prevent, and, for six of them,
+where the rule can be seen working in one of three repos.
 
 ## In one minute
 
@@ -43,6 +33,16 @@ match in time.
 | [Where I use AI](pages/06-where-i-use-ai.md) | AI does the reading and the watching. People keep the judgement and approve anything that moves money or cannot be undone. |
 | [Where paid stops](pages/07-where-paid-stops.md) | Paid is one lever among several. The free trial, sales capacity, follow-up and organic search are judged by the same payback test, on pipeline and revenue. |
 
+## In a marketplace
+
+The same rules hold in a marketplace, with three changes. There are two
+sides to acquire, and the scarcer one sets the budget: demand the supply
+cannot serve is wasted spend, and so is supply nobody asks for. The value
+sent to the platforms is what a match earns the business, net revenue rather
+than the value transacted (GMV). And the ceiling that sales capacity sets on
+[page 7](pages/07-where-paid-stops.md) becomes liquidity: how many requests
+find a match in time.
+
 ## The repos behind it
 
 Three repos apply these rules to the data of Tallybrook, a fictional B2B
@@ -52,11 +52,12 @@ against the truth. The figures on these pages come from that data.
 
 - [crm-to-bidding](https://github.com/franromo-growth/crm-to-bidding): what
   each lead is worth, sent back to the ad platforms, and the CRM (or the
-  warehouse behind it) checked against what they report.
+  warehouse that joins it) checked against what they report.
 - [growth-budget-planner](https://github.com/franromo-growth/growth-budget-planner):
   where the next euro should go, and whether it pays back at all.
 - [paid-media-skills](https://github.com/franromo-growth/paid-media-skills):
-  three read-only agents for the weekly work, scored against known answers.
+  three read-only agents for the weekly work, built as Claude Code skills
+  and scored against known answers.
 
 Drafted with Claude from my notes.
 
